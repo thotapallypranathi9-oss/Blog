@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Friday — Tech Notes</title>
+  <meta name="description" content="A minimal blog homepage for technical write-ups." />
+  <meta property="og:title" content="Friday — Tech Notes" />
+  <meta property="og:description" content="A minimal blog homepage for technical write-ups." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✍️</text></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">Friday</a>
+      <nav class="nav">
+        <a href="#" aria-disabled="true">Home</a>
+        <a href="#" aria-disabled="true">About</a>
+        <a href="#" aria-disabled="true">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="title">Friday — Tech Notes</h1>
+      <p class="subtitle">Crisp write-ups on web, Git, and deployment. New posts every week.</p>
+    </section>
+
+    <section aria-label="Post previews" class="posts">
+      <!-- Post #1 (initial commit) -->
+      <article class="post-card">
+        <a class="post-link" href="#" aria-disabled="true">
+          <h2 class="post-title">Getting Started with GitHub Pages</h2>
+        </a>
+        <p class="post-meta">Published <time datetime="2025-08-01">Aug 1, 2025</time> · 3 min read</p>
+        <p class="post-excerpt">
+          Learn how to turn a simple HTML file into a live website using Git, GitHub,
+          and GitHub Pages—no servers needed.
+        </p>
+        <a class="read-more" href="#" aria-disabled="true">Read more</a>
+      </article>
+
+      <!-- Post #2 (add this in your second commit/push) -->
+      <article class="post-card">
+        <a class="post-link" href="#" aria-disabled="true">
+          <h2 class="post-title">HTML & CSS: A Minimal, Modern Blog Layout</h2>
+        </a>
+        <p class="post-meta">Published <time datetime="2025-08-08">Aug 8, 2025</time> · 4 min read</p>
+        <p class="post-excerpt">
+          Build a clean, responsive landing page with semantic HTML and a few reusable
+          utility classes—no frameworks required.
+        </p>
+        <a class="read-more" href="#" aria-disabled="true">Read more</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Friday — Built with ♥ using GitHub Pages.</p>
+      <a class="repo-link" href="#" aria-disabled="true">View Source</a>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
